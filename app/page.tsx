@@ -6,6 +6,8 @@ import { services, workItems } from "@/lib/site-data";
 import { StructuredData } from "@/components/structured-data";
 import { TrackedLink } from "@/components/analytics";
 
+const coreServices = services.filter((service) => ["seo", "web-development"].includes(service.slug));
+
 const homepageSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -16,7 +18,7 @@ const homepageSchema = {
   telephone: "+923414612698",
   provider: { "@id": "https://koduradigital.vercel.app/#organization" },
   areaServed: ["Worldwide", "United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates", "Europe"],
-  serviceType: ["Digital marketing", "SEO", "Lead generation", "Web development", "App development", "AI automation"],
+  serviceType: ["Web design", "SEO"],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",
@@ -37,11 +39,14 @@ export default function Home() {
             <div>
               <div className="mb-6 inline-flex items-center gap-3 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.26em] text-blue-100">
                 <span className="h-2 w-2 rounded-full bg-blue-400" />
-                KODURA DIGITAL • GLOBAL DIGITAL GROWTH PARTNER
+                KODURA DIGITAL • WEB DESIGN & SEO
               </div>
               <h1 className="max-w-4xl text-5xl font-black tracking-[-0.07em] text-white sm:text-6xl lg:text-7xl">
-                Turn digital problems into your next source of growth.
+                Web design and SEO for businesses ready to grow.
               </h1>
+              <p className="mt-6 max-w-2xl text-base leading-7 text-slate-200 sm:text-lg">
+                Clear, conversion-focused websites and practical SEO for growing businesses in the US, UK, and Europe. Remote from Pakistan.
+              </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <ButtonLink href="/free-growth-audit">Get a Free Growth Audit</ButtonLink>
                 <ButtonLink href="/work" variant="secondary">Explore Our Work</ButtonLink>
@@ -97,9 +102,12 @@ export default function Home() {
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionEyebrow>01 / WHAT WE DO</SectionEyebrow>
-        <SectionHeading>Everything your growth needs.</SectionHeading>
-        <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {services.map((service) => (
+        <SectionHeading>Two core services. One clearer growth path.</SectionHeading>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-400">
+          Start with a stronger website or a clearer path to search visibility. We focus on the work most relevant to your business goal.
+        </p>
+        <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-2">
+          {coreServices.map((service) => (
             <Card key={service.slug} className="flex h-full flex-col justify-between">
               <div>
                 <div className="mb-5 flex items-center justify-between">

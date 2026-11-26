@@ -100,7 +100,7 @@ export const services: Service[] = [
   },
   {
     slug: "web-development",
-    title: "Web Development",
+    title: "Web Design & Development",
     short: "Fast, modern websites and web applications designed around users and business goals.",
     description:
       "We create business websites, marketing sites, custom platforms, and product experiences that are conversion-focused, responsive, and built for growth.",
@@ -115,9 +115,9 @@ export const services: Service[] = [
       "Responsive development",
     ],
     cta: "Build Your Website",
-    metaTitle: "Web Development Agency | Business Websites & Web Apps",
+    metaTitle: "Web Design & Development Agency | Business Websites",
     metaDescription:
-      "Kodura Digital builds modern websites and web applications that improve user experience, conversion, and business performance.",
+      "Kodura Digital designs responsive business websites with clear messaging, user-friendly journeys, and focused inquiry paths.",
   },
   {
     slug: "app-development",

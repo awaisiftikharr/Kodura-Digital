@@ -16,23 +16,20 @@ export const metadata: Metadata = {
   creator: "Kodura Digital",
   publisher: "Kodura Digital",
   title: {
-    default: "Kodura Digital | Digital Marketing, SEO & Web Development Agency",
+    default: "Kodura Digital | Web Design & SEO for Growing Businesses",
     template: "%s | Kodura Digital",
   },
   description:
-    "Kodura Digital helps businesses worldwide grow through digital marketing, SEO, lead generation, web development, app development, AI and automation.",
+    "Website design and practical SEO for growing businesses in the United States, United Kingdom, and Europe. Remote from Pakistan.",
   alternates: {
     canonical: "/",
     languages: { "en-US": "/" },
   },
   keywords: [
-    "digital marketing agency",
+    "web design for growing businesses",
+    "website design agency",
+    "SEO for growing businesses",
     "SEO agency",
-    "lead generation agency",
-    "web development agency",
-    "app development",
-    "AI automation",
-    "global digital growth partner",
   ],
   robots: {
     index: true,
@@ -46,9 +43,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Kodura Digital",
+    title: "Web Design & SEO for Growing Businesses | Kodura Digital",
     description:
-      "Digital Solutions That Drive Business Growth.",
+      "Website design and practical SEO for growing businesses in the United States, United Kingdom, and Europe. Remote from Pakistan.",
     url: "https://koduradigital.vercel.app",
     siteName: "Kodura Digital",
     type: "website",
@@ -64,9 +61,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kodura Digital",
+    title: "Web Design & SEO for Growing Businesses | Kodura Digital",
     description:
-      "Digital Solutions That Drive Business Growth.",
+      "Website design and practical SEO for growing businesses in the United States, United Kingdom, and Europe. Remote from Pakistan.",
     images: ["/og-kodura.svg"],
   },
   icons: {
